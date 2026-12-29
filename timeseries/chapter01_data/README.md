@@ -1,0 +1,1 @@
+The data spans from 2020 to 2024, sourced from https://open-meteo.com/, with daily temperatures aggregated to monthly means measured in degrees Celsius. This dataset is particularly useful for learning because temperature naturally exhibits strong seasonality—warm summers and cold winters repeat predictably each year.
